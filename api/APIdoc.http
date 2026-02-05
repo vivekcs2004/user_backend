@@ -1,0 +1,33 @@
+#create
+###
+POST http://127.0.0.1:8000/user/
+Content-Type: application/json
+
+{
+  "username":"vivek 4",
+  "email":"vivek4@gmail.com",
+  "password":"vivek@123",
+  "age":-1
+
+}
+
+#list
+###
+GET http://127.0.0.1:8000/user/ 
+Accept: application/json
+
+#retrieve
+###
+GET http://127.0.0.1:8000/user/1/
+Accept: application/json
+
+#update
+###
+PUT http://127.0.0.1:8000/user/1/ 
+Content-Type: application/json
+
+
+
+#delete
+###
+DELETE http://127.0.0.1:8000/user/2/
